@@ -1,4 +1,3 @@
-# Useful Links
 [Tutorial Slick2D](http://notasdesoftware.com/2014/07/hola-mundo-en-slick2d.html)  
 
 [Canal de Youtube para lo básico de Java (Antonio)](https://www.youtube.com/channel/UCwRNHei-80IiXLLuBPdb00Q)  
