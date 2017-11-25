@@ -9,4 +9,6 @@
 
 [Moviendo objetos...Portugues](https://www.revista-programar.info/artigos/pong-com-slick2d-em-java/)   
 
-[Curso Slick2D](https://www.youtube.com/watch?v=iAPf4xzYDp8&list=PL173D1B442B7F4C3F)
+[Slick2D – 1. Instalando Eclipse y el JDK](https://www.youtube.com/watch?v=iAPf4xzYDp8&list=PL173D1B442B7F4C3F)
+
+[Slick2D – 2. Instalando Slick2D](https://youtu.be/qSx4hp47dag?list=PL173D1B442B7F4C3F)
